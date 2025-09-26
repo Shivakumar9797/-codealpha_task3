@@ -1,0 +1,17 @@
+/* basic chatbot */
+print("Hello! I am siri. Type 'bye' to quit.")
+
+while True:
+    user = input("You: ").lower()
+
+    if user == "bye":
+        print("siri: Goodbye!")
+        break
+    elif "hello" in user or "hi" in user:
+        print("siri: Hi! How are you?")
+    elif "how are you" in user:
+        print("siri: I am fine, thank you! What about you?")
+    elif "name" in user:
+        print("siri: I am your siri friend.")
+    else:
+        print("siri: Sorry, I don't understand that.")
